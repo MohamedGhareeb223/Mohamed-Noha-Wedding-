@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Mohamed &amp; Noha | دعوة زفاف محمد ونهى</title>
+  <meta property="og:title" content="The Wedding of Mohamed &amp; Noha | حفل زفاف محمد ونهى" />
+  <meta property="og:description" content="Friday, January 1, 2027 · 3:00 PM – 6:00 PM · Le Ciel Hall, Maadi Island, Cairo" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ivory: #F7F3EB;
+      --bone: #EFE8DB;
+      --champagne: #E5D9C3;
+      --gold: #C4A265;
+      --gold-light: #DFC48D;
+      --gold-deep: #8C6D37;
+      --espresso: #2B2318;
+      --olive: #5B6251;
+      --muted: #6F614D;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      max-height: 100dvh;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background-color: #E5DDD0;
+      color: var(--espresso);
+      font-family: 'Cormorant Garamond', 'Amiri', serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stage {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      height: 100dvh;
+      max-height: 100dvh;
+      background-color: var(--ivory);
+      overflow: hidden;
+      box-shadow: 0 28px 80px rgba(43, 35, 24, 0.24);
+    }
+
+    .paper-grain {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.32;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+    }
+
+    /* ================= OPENING COVER: BLIND-EMBOSSED ARCHITECTURAL GATEFOLD ================= */
+    #cover {
+      position: absolute;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1800px;
+      cursor: pointer;
+      transition: visibility 1.4s;
+    }
+
+    #cover.opened {
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .door {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: linear-gradient(180deg, #F9F5EE 0%, #F1E9DC 55%, #EAE0CE 100%);
+      transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 1.3s ease;
+      will-change: transform;
+    }
+
+    .door-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 1px solid rgba(196, 162, 101, 0.42);
+      box-shadow: inset -18px 0 32px rgba(140, 109, 55, 0.06);
+    }
+
+    .door-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: -8px 0 24px rgba(43, 35, 24, 0.12), inset 14px 0 24px rgba(255, 253, 248, 0.65);
+    }
+
+    .door::before {
+      content: "";
+      position: absolute;
+      top: 28px;
+      bottom: 28px;
+      width: calc(100% - 22px);
+      border: 1px solid rgba(196, 162, 101, 0.35);
+      pointer-events: none;
+    }
+
+    .door-left::before {
+      left: 22px;
+      border-right: none;
+      border-top-left-radius: 190px;
+    }
+
+    .door-right::before {
+      right: 22px;
+      border-left: none;
+      border-top-right-radius: 190px;
+    }
+
+    #cover.opened .door-left {
+      transform: rotateY(-106deg);
+      box-shadow: 24px 0 50px rgba(43, 35, 24, 0.28);
+    }
+
+    #cover.opened .door-right {
+      transform: rotateY(106deg);
+      box-shadow: -24px 0 50px rgba(43, 35, 24, 0.28);
+    }
+
+    .seal-center {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: opacity 0.55s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #cover.opened .seal-center {
+      opacity: 0;
+      transform: scale(0.86);
+      pointer-events: none;
+    }
+
+    .cover-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.34em;
+      color: var(--olive);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .monogram-seal {
+      position: relative;
+      width: 158px;
+      height: 158px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: radial-gradient(circle at 32% 28%, #FFFDF8 0%, #F5EEE1 62%, #E8DAC1 100%);
+      box-shadow:
+        0 18px 42px rgba(43, 35, 24, 0.16),
+        0 0 0 8px rgba(247, 243, 235, 0.72),
+        0 0 0 9px rgba(196, 162, 101, 0.32),
+        inset 0 2px 10px rgba(255, 255, 255, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .monogram-seal:active {
+      transform: scale(0.95);
+    }
+
+    .monogram-seal::after {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: linear-gradient(120deg, transparent 38%, rgba(255, 252, 242, 0.75) 50%, transparent 62%);
+      transform: translateX(-100%);
+      animation: foilSweep 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes foilSweep {
+      0%, 55% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    .monogram-svg {
+      width: 112px;
+      height: 112px;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 2px 3px rgba(140, 109, 55, 0.22));
+    }
+
+    .cover-cta {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cover-cta-en {
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.28em;
+      color: var(--gold-deep);
+    }
+
+    .cover-cta-ar {
+      font-family: 'Amiri', serif;
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    /* ================= CINEMA TOP PROGRESS BAR ================= */
+    .cinema-progress {
+      position: absolute;
+      top: 14px;
+      left: 22px;
+      right: 22px;
+      z-index: 40;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    .cinema-progress.visible {
+      opacity: 1;
+    }
+
+    .prog-track {
+      height: 2px;
+      background: rgba(196, 162, 101, 0.28);
+      border-radius: 2px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold-deep), var(--gold), var(--gold-light));
+      transition: width 0.25s linear;
+    }
+
+    /* ================= EDITORIAL INTERIOR FRAME ================= */
+    #interior {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      padding: 26px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      transform: scale(0.98);
+      transition: opacity 1s ease 0.35s, transform 1s ease 0.35s;
+    }
+
+    #interior.revealed {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .arch-card {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      background: linear-gradient(180deg, #FDFBF7 0%, #F7F2E7 62%, #EFE6D5 100%);
+      border: 1.2px solid rgba(196, 162, 101, 0.62);
+      border-radius: 205px 205px 18px 18px;
+      padding: 28px 20px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow:
+        0 18px 46px rgba(43, 35, 24, 0.08),
+        inset 0 0 0 6px #FAF6EE,
+        inset 0 0 0 7px rgba(196, 162, 101, 0.28);
+      overflow: hidden;
+    }
+
+    .acts-viewport {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .act {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 14px;
+      padding: 10px 4px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(16px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.8s;
+    }
+
+    .act.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .stagger {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .act.active .stagger {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .act.active .stagger:nth-child(1) { transition-delay: 0.1s; }
+    .act.active .stagger:nth-child(2) { transition-delay: 0.22s; }
+    .act.active .stagger:nth-child(3) { transition-delay: 0.34s; }
+    .act.active .stagger:nth-child(4) { transition-delay: 0.46s; }
+    .act.active .stagger:nth-child(5) { transition-delay: 0.58s; }
+    .act.active .stagger:nth-child(6) { transition-delay: 0.70s; }
+
+    .botanical-svg path {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      transition: stroke-dashoffset 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+    }
+
+    .act.active .botanical-svg path {
+      stroke-dashoffset: 0;
+    }
+
+    .kicker-en {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.32em;
+      color: var(--olive);
+      text-transform: uppercase;
+    }
+
+    .bismillah {
+      font-family: 'Amiri', serif;
+      font-size: clamp(1.3rem, 3vh, 1.55rem);
+      font-weight: 700;
+      color: var(--gold-deep);
+    }
+
+    .verse {
+      font-family: 'Amiri', serif;
+      font-size: clamp(0.92rem, 2.05vh, 1.04rem);
+      color: var(--muted);
+      line-height: 1.75;
+      padding: 10px 14px;
+      border-top: 1px solid rgba(196, 162, 101, 0.35);
+      border-bottom: 1px solid rgba(196, 162, 101, 0.35);
+      max-width: 340px;
+    }
+
+    .invite-line {
+      font-family: 'Amiri', serif;
+      font-size: 1.08rem;
+      color: var(--espresso);
+    }
+
+    .names-ar {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: clamp(2.8rem, 6.4vh, 3.45rem);
+      font-weight: 700;
+      line-height: 1.25;
+      background: linear-gradient(135deg, #7A5C29 0%, #D2AE68 48%, #7A5C29 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: goldShift 5s linear infinite;
+    }
+
+    @keyframes goldShift {
+      to { background-position: 200% center; }
+    }
+
+    .names-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.45rem, 3.2vh, 1.8rem);
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--espresso);
+      direction: ltr;
+    }
+
+    .names-en span {
+      font-style: italic;
+      color: var(--gold);
+      margin: 0 4px;
+    }
+
+    .hairline-rule {
+      width: 110px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .date-editorial {
+      width: 100%;
+      padding: 16px 12px;
+      border-top: 1px solid rgba(196, 162, 101, 0.42);
+      border-bottom: 1px solid rgba(196, 162, 101, 0.42);
+    }
+
+    .date-day-en {
+      font-family: 'Cinzel', serif;
+      font-size: 0.76rem;
+      letter-spacing: 0.28em;
+      color: var(--olive);
+      margin-bottom: 6px;
+    }
+
+    .date-big {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.85rem, 4.2vh, 2.25rem);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--espresso);
+      direction: ltr;
+    }
+
+    .date-ar {
+      font-family: 'Amiri', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      margin-top: 2px;
+    }
+
+    .time-block {
+      margin-top: 10px;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .arrival-pill {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(91, 98, 81, 0.35);
+      background: rgba(91, 98, 81, 0.08);
+      color: var(--olive);
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .cd-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      width: 100%;
+      direction: ltr;
+    }
+
+    .cd-cell {
+      padding: 12px 4px;
+      border: 1px solid rgba(196, 162, 101, 0.45);
+      border-radius: 12px;
+      background: rgba(255, 253, 249, 0.72);
+    }
+
+    .cd-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      line-height: 1.1;
+    }
+
+    .cd-lbl {
+      font-family: 'Cinzel', serif;
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .venue-engraving {
+      width: 240px;
+      height: 112px;
+    }
+
+    .venue-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.85rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--espresso);
+    }
+
+    .venue-name-ar {
+      font-family: 'Amiri', serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      margin-top: -4px;
+    }
+
+    .venue-addr {
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .venue-addr-en {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      color: var(--olive);
+      margin-top: 2px;
+    }
+
+    .action-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 4px;
+    }
+
+    .action-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #9A783C 0%, #C4A265 50%, #8C6D37 100%);
+      color: #FFFDF8;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(140, 109, 55, 0.25);
+    }
+
+    .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 10px 8px;
+      border-radius: 999px;
+      border: 1.2px solid rgba(196, 162, 101, 0.72);
+      background: rgba(255, 253, 248, 0.85);
+      color: var(--espresso);
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .closing-note {
+      font-family: 'Amiri', serif;
+      font-size: 1.06rem;
+      color: var(--gold-deep);
+      margin-top: 4px;
+    }
+
+    .footer-hud {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid rgba(196, 162, 101, 0.25);
+      direction: ltr;
+    }
+
+    .hud-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(196, 162, 101, 0.55);
+      background: rgba(255, 253, 248, 0.9);
+      color: var(--espresso);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .hud-nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hud-step-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+    }
+
+    .eq {
+      display: flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .eq span {
+      width: 2px;
+      height: 4px;
+      background: var(--gold-deep);
+      border-radius: 1px;
+    }
+
+    .hud-btn.playing .eq span:nth-child(1) { animation: eq 0.65s infinite alternate; }
+    .hud-btn.playing .eq span:nth-child(2) { animation: eq 0.45s infinite alternate 0.15s; }
+    .hud-btn.playing .eq span:nth-child(3) { animation: eq 0.75s infinite alternate 0.1s; }
+
+    @keyframes eq {
+      0% { height: 3px; }
+      100% { height: 12px; }
+    }
+
+    #toast {
+      position: absolute;
+      bottom: 66px;
+      left: 50%;
+      transform: translateX(-50%) translateY(40px);
+      background: var(--espresso);
+      color: #FFFDF8;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 0.8rem;
+      border: 1px solid var(--gold);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s ease;
+      z-index: 200;
+      white-space: nowrap;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <audio id="audio" src="audio.mp3" preload="auto" loop playsinline></audio>
+
+  <div class="stage">
+    <div class="paper-grain"></div>
+
+    <!-- 20-SECOND CINEMA PROGRESS BAR -->
+    <div class="cinema-progress" id="cinema-progress">
+      <div class="prog-track" data-go="0"><div class="prog-fill" id="pf-0"></div></div>
+      <div class="prog-track" data-go="1"><div class="prog-fill" id="pf-1"></div></div>
+      <div class="prog-track" data-go="2"><div class="prog-fill" id="pf-2"></div></div>
+    </div>
+
+    <!-- OPENING COVER: BLIND-EMBOSSED ARCHITECTURAL GATEFOLD -->
+    <div id="cover" role="button" tabindex="0" aria-label="Open wedding invitation">
+      <div class="door door-left"></div>
+      <div class="door door-right"></div>
+
+      <div class="seal-center">
+        <div class="cover-kicker">CAIRO · 01 · 01 · 2027</div>
+        <button type="button" class="monogram-seal" aria-label="Open invitation">
+          <svg class="monogram-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="champagneFoil" x1="15%" y1="10%" x2="85%" y2="90%">
+                <stop offset="0%" stop-color="#DFC48D" />
+                <stop offset="45%" stop-color="#C4A265" />
+                <stop offset="100%" stop-color="#8C6D37" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#champagneFoil)" fill-rule="evenodd" d="M 78.0 108.7 Q 77.2 108.6 76.6 109.0 Q 76.0 109.5 74.1 112.5 Q 72.1 115.6 70.4 118.9 Q 68.6 122.2 68.6 122.7 Q 68.6 123.2 70.1 124.6 Q 71.5 126.1 77.9 130.7 Q 84.2 135.3 85.0 135.3 Q 85.8 135.3 86.5 134.7 Q 87.1 134.0 89.8 129.4 Q 92.5 124.8 94.1 120.3 L 94.1 120.3 L 86.5 114.6 Q 78.8 108.9 78.0 108.7 Z M 198.6 85.8 Q 196.2 80.6 193.0 76.3 Q 189.8 72.0 187.6 69.9 Q 185.4 67.9 183.2 66.3 Q 180.9 64.7 180.1 64.7 Q 179.3 64.7 178.9 65.0 Q 178.4 65.3 162.8 99.3 Q 147.2 133.4 140.9 144.8 Q 134.5 156.3 130.8 161.2 Q 127.2 166.1 122.9 170.9 Q 118.6 175.7 115.2 178.4 Q 111.9 181.1 107.0 184.1 Q 102.0 187.1 97.3 189.4 Q 92.5 191.6 87.3 193.3 Q 82.0 195.1 79.5 195.6 Q 76.9 196.0 70.7 195.7 Q 64.5 195.4 60.9 194.8 Q 57.2 194.1 50.0 191.6 Q 42.9 189.1 34.0 184.9 Q 25.1 180.8 21.4 178.6 Q 17.7 176.3 16.5 176.6 L 16.5 176.6 L 16.5 177.4 Q 16.5 178.2 24.0 184.8 Q 31.4 191.3 36.5 195.3 Q 41.6 199.2 48.1 203.2 Q 54.6 207.2 57.5 208.3 Q 60.4 209.4 65.6 210.2 Q 70.9 211.0 77.2 210.7 Q 83.6 210.4 90.0 208.9 Q 96.3 207.5 102.7 204.8 Q 109.0 202.1 111.9 200.3 Q 114.8 198.6 117.6 196.0 Q 120.5 193.5 125.0 188.1 Q 129.4 182.7 132.4 178.2 Q 135.4 173.8 139.6 166.3 Q 143.7 158.8 146.7 152.6 Q 149.8 146.4 153.7 137.4 Q 157.7 128.3 160.9 119.7 Q 164.1 111.1 165.5 107.9 Q 166.9 104.8 168.2 103.2 L 168.2 103.2 L 168.5 103.3 Q 168.9 103.5 168.9 110.2 Q 168.9 116.8 169.5 120.7 Q 170.1 124.5 171.2 128.3 Q 172.3 132.1 173.8 135.4 Q 175.2 138.8 176.6 141.2 Q 178.1 143.6 180.9 146.4 Q 183.8 149.3 188.3 151.2 L 188.3 151.2 L 190.0 149.4 Q 191.8 147.7 194.6 142.3 Q 197.5 136.9 199.5 131.9 Q 201.6 127.0 202.7 121.1 Q 203.8 115.2 203.8 109.8 Q 203.8 104.4 203.2 100.6 Q 202.6 96.8 201.8 93.9 Q 201.0 91.1 198.6 85.8 Z M 180.0 92.3 L 182.1 94.7 Q 184.1 97.1 186.8 102.4 Q 189.5 107.6 190.3 110.0 Q 191.1 112.4 192.1 117.0 Q 193.0 121.6 193.2 124.8 Q 193.3 128.0 192.7 128.6 L 192.7 128.6 L 191.3 127.3 Q 189.8 126.1 188.3 123.8 Q 186.7 121.6 184.8 117.2 Q 182.8 112.7 181.4 107.1 Q 180.0 101.6 179.7 97.3 Q 179.3 93.0 180.0 92.3 Z M 77.6 9.0 L 76.0 9.6 L 76.8 14.4 Q 77.6 19.2 77.6 27.3 Q 77.6 35.4 77.1 39.9 Q 76.6 44.3 75.2 49.9 Q 73.7 55.4 71.8 60.2 Q 69.9 65.0 61.6 78.3 Q 53.4 91.7 49.7 99.2 Q 46.1 106.7 43.8 114.0 Q 41.6 121.3 40.5 127.8 Q 39.4 134.3 39.5 140.1 Q 39.7 145.8 40.2 148.5 Q 40.7 151.2 42.1 156.3 Q 43.5 161.4 44.8 164.2 Q 46.1 167.1 48.1 170.0 Q 50.2 172.8 53.2 175.5 Q 56.2 178.2 58.6 179.5 Q 61.0 180.8 64.0 181.6 Q 67.1 182.4 72.8 182.2 Q 78.5 182.1 82.8 180.9 Q 87.1 179.8 92.0 177.4 Q 97.0 175.1 101.9 171.2 Q 106.8 167.4 110.8 163.0 Q 114.8 158.5 117.5 153.3 Q 120.2 148.0 122.4 142.1 Q 124.6 136.2 126.1 128.8 Q 127.5 121.3 127.5 116.0 Q 127.5 110.8 126.1 105.5 Q 124.6 100.3 118.0 88.1 Q 111.3 75.8 109.4 71.0 Q 107.5 66.3 107.0 64.4 Q 106.5 62.4 105.2 62.1 L 105.2 62.1 L 104.4 63.2 Q 103.6 64.4 102.0 70.6 Q 100.5 76.8 100.6 78.7 Q 100.8 80.6 102.5 85.3 Q 104.3 90.1 106.7 94.9 Q 109.0 99.7 111.9 104.4 Q 114.8 109.2 116.7 113.0 Q 118.6 116.8 119.5 119.7 Q 120.5 122.6 121.0 126.5 Q 121.5 130.5 121.0 132.4 Q 120.5 134.3 118.9 137.5 Q 117.3 140.7 115.4 143.2 Q 113.5 145.8 110.2 149.1 Q 106.8 152.5 103.5 155.0 Q 100.1 157.6 95.7 159.8 Q 91.2 162.0 86.0 163.3 Q 80.7 164.6 75.2 164.4 Q 69.6 164.2 65.8 162.8 Q 62.0 161.4 58.8 158.4 Q 55.6 155.3 53.5 152.1 Q 51.5 149.0 50.0 145.3 Q 48.6 141.7 47.7 137.8 Q 46.7 134.0 46.2 130.8 Q 45.7 127.7 45.7 123.7 Q 45.7 119.7 47.3 116.2 Q 48.9 112.7 54.3 104.1 Q 59.7 95.5 65.0 86.5 Q 70.2 77.4 72.9 70.2 Q 75.6 63.1 77.9 53.7 Q 80.1 44.3 80.7 37.3 Q 81.4 30.3 80.9 23.3 Q 80.4 16.3 79.8 13.9 Q 79.1 11.5 77.6 9.0 Z" />
+          </svg>
+        </button>
+        <div class="cover-cta">
+          <span class="cover-cta-en">TAP TO OPEN</span>
+          <span class="cover-cta-ar">اضغط لفتح الدعوة</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERIOR: MAISON DU NIL EDITORIAL EXPERIENCE -->
+    <main id="interior">
+      <div class="arch-card">
+        <div class="acts-viewport" id="viewport">
+
+          <!-- ACT I: EDITORIAL COVER & COUPLE BRANDING -->
+          <section class="act active" data-act="0">
+            <svg class="botanical-svg stagger" width="120" height="32" viewBox="0 0 120 32" fill="none">
+              <path d="M12 24 C32 22 48 12 60 6 C72 12 88 22 108 24" stroke="#5B6251" stroke-width="1.1" stroke-linecap="round"/>
+              <path d="M36 18 C32 10 38 6 44 12 M84 18 C88 10 82 6 76 12" stroke="#C4A265" stroke-width="1.1" stroke-linecap="round"/>
+              <circle cx="60" cy="6" r="2.2" fill="#C4A265"/>
+            </svg>
+
+            <div class="bismillah stagger">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+
+            <div class="verse stagger">
+              ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾
+            </div>
+
+            <div class="kicker-en stagger">THE WEDDING OF</div>
+
+            <div class="stagger">
+              <p class="invite-line">نتشرف بدعوتكم لحضور حفل زفاف</p>
+              <h1 class="names-ar">محمد و نهى</h1>
+              <div class="names-en">MOHAMED <span>&amp;</span> NOHA</div>
+            </div>
+
+            <div class="hairline-rule stagger"></div>
+          </section>
+
+          <!-- ACT II: DATE, TIME & LIVE COUNTDOWN -->
+          <section class="act" data-act="1">
+            <div class="kicker-en stagger">SAVE THE DATE · موعدنا المنتظر</div>
+
+            <div class="date-editorial stagger">
+              <div class="date-day-en">FRIDAY · JANUARY</div>
+              <div class="date-big">01 · 01 · 2027</div>
+              <div class="date-ar">الجمعة، ١ يناير ٢٠٢٧</div>
+              <div class="time-block">
+                3:00 PM – 6:00 PM<br />
+                من الساعة ٣:٠٠ عصراً إلى ٦:٠٠ مساءً
+              </div>
+              <span class="arrival-pill">Arrival at 2:30 PM · يُفضّل الحضور ٢:٣٠ عصراً</span>
+            </div>
+
+            <div class="kicker-en stagger" style="margin-top:4px;">COUNTDOWN UNTIL OUR DAY</div>
+
+            <div class="cd-row stagger">
+              <div class="cd-cell"><div class="cd-val" id="d">00</div><div class="cd-lbl">DAYS</div></div>
+              <div class="cd-cell"><div class="cd-val" id="h">00</div><div class="cd-lbl">HRS</div></div>
+              <div class="cd-cell"><div class="cd-val" id="m">00</div><div class="cd-lbl">MIN</div></div>
+              <div class="cd-cell"><div class="cd-val" id="s">00</div><div class="cd-lbl">SEC</div></div>
+            </div>
+          </section>
+
+          <!-- ACT III: ARCHITECTURAL VENUE & HOSPITALITY -->
+          <section class="act" data-act="2">
+            <div class="kicker-en stagger">THE VENUE · مكان الحفل</div>
+
+            <svg class="venue-engraving botanical-svg stagger" viewBox="0 0 260 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 102 L240 102" stroke="#C4A265" stroke-width="1.2"/>
+              <path d="M46 102 L46 52 L214 52 L214 102" stroke="#8C6D37" stroke-width="1.1"/>
+              <path d="M84 52 L130 22 L176 52" stroke="#8C6D37" stroke-width="1.2"/>
+              <path d="M112 102 L112 68 C112 58 148 58 148 68 L148 102" stroke="#C4A265" stroke-width="1.3"/>
+              <path d="M64 102 L64 72 C64 64 84 64 84 72 L84 102" stroke="#C4A265" stroke-width="1"/>
+              <path d="M176 102 L176 72 C176 64 196 64 196 72 L196 102" stroke="#C4A265" stroke-width="1"/>
+              <path d="M30 110 Q90 105 130 110 T230 110" stroke="#5B6251" stroke-width="0.9" opacity="0.7"/>
+            </svg>
+
+            <div class="stagger">
+              <div class="venue-name-en">Le Ciel Hall</div>
+              <div class="venue-name-ar">قاعة لوسيال</div>
+              <div class="venue-addr">جزيرة المعادي - كورنيش المعادي</div>
+              <div class="venue-addr-en">MAADI ISLAND · MAADI CORNICHE · CAIRO</div>
+            </div>
+
+            <div class="action-group stagger">
+              <a href="https://maps.app.goo.gl/QW7quznnVMX3MiwBA?g_st=ic" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <span>موقع القاعة على الخريطة · Open Location</span>
+              </a>
+              <div class="action-duo">
+                <button type="button" class="btn-secondary" id="cal-btn">إضافة للتقويم</button>
+                <button type="button" class="btn-secondary" id="share-btn">مشاركة الدعوة</button>
+              </div>
+            </div>
+
+            <div class="closing-note stagger">حضوركم يزيد فرحتنا بهجة وسروراً</div>
+          </section>
+
+        </div>
+
+        <div class="footer-hud">
+          <button type="button" class="hud-btn" id="auto-btn" aria-label="Play or pause cinematic sequence">
+            <svg id="ico-pause" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+            <svg id="ico-play" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="display:none"><polygon points="7,5 19,12 7,19"/></svg>
+          </button>
+
+          <div class="hud-nav">
+            <button type="button" class="hud-btn" id="prev-btn" aria-label="Previous scene">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span class="hud-step-label" id="step-lbl">01 / 03</span>
+            <button type="button" class="hud-btn" id="next-btn" aria-label="Next scene">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <button type="button" class="hud-btn" id="audio-btn" aria-label="Toggle music">
+            <div class="eq"><span></span><span></span><span></span></div>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div id="toast">تم نسخ رابط الدعوة</div>
+  </div>
+
+  <script>
+    (function () {
+      const cover = document.getElementById('cover');
+      const interior = document.getElementById('interior');
+      const progWrap = document.getElementById('cinema-progress');
+      const fills = [document.getElementById('pf-0'), document.getElementById('pf-1'), document.getElementById('pf-2')];
+      const acts = Array.from(document.querySelectorAll('.act'));
+      const stepLbl = document.getElementById('step-lbl');
+      const audio = document.getElementById('audio');
+      const audioBtn = document.getElementById('audio-btn');
+      const autoBtn = document.getElementById('auto-btn');
+      const icoPlay = document.getElementById('ico-play');
+      const icoPause = document.getElementById('ico-pause');
+      const toast = document.getElementById('toast');
+
+      const ACT_DURATION = 6500;
+      let current = 0;
+      let opened = false;
+      let autoPlaying = true;
+      let actStart = 0;
+      let rafId = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2400);
+      }
+
+      function setAct(idx) {
+        current = (idx + acts.length) % acts.length;
+        acts.forEach((el, i) => el.classList.toggle('active', i === current));
+        stepLbl.textContent = `0${current + 1} / 03`;
+        fills.forEach((f, i) => {
+          f.style.width = i < current ? '100%' : '0%';
+        });
+        actStart = performance.now();
+      }
+
+      function tickCinema(now) {
+        if (!autoPlaying) return;
+        const pct = Math.min(100, ((now - actStart) / ACT_DURATION) * 100);
+        fills[current].style.width = pct + '%';
+        if (pct >= 100) {
+          if (current < acts.length - 1) {
+            setAct(current + 1);
+          } else {
+            autoPlaying = false;
+            icoPause.style.display = 'none';
+            icoPlay.style.display = 'block';
+            return;
+          }
+        }
+        rafId = requestAnimationFrame(tickCinema);
+      }
+
+      function startCinema() {
+        autoPlaying = true;
+        icoPause.style.display = 'block';
+        icoPlay.style.display = 'none';
+        actStart = performance.now();
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(tickCinema);
+      }
+
+      function stopCinema() {
+        autoPlaying = false;
+        icoPause.style.display = 'none';
+        icoPlay.style.display = 'block';
+        if (rafId) cancelAnimationFrame(rafId);
+      }
+
+      function openInvite() {
+        if (opened) return;
+        opened = true;
+        cover.classList.add('opened');
+        interior.classList.add('revealed');
+        progWrap.classList.add('visible');
+        try { audio.currentTime = 0; } catch (e) {}
+        audio.play().then(() => audioBtn.classList.add('playing')).catch(() => {});
+        setAct(0);
+        startCinema();
+      }
+
+      cover.addEventListener('click', openInvite);
+      cover.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') openInvite(); });
+
+      autoBtn.addEventListener('click', () => {
+        if (autoPlaying) stopCinema();
+        else {
+          if (current === acts.length - 1 && parseFloat(fills[2].style.width) >= 99) setAct(0);
+          startCinema();
+        }
+      });
+
+      document.getElementById('prev-btn').addEventListener('click', () => { stopCinema(); setAct(current - 1); });
+      document.getElementById('next-btn').addEventListener('click', () => { stopCinema(); setAct(current + 1); });
+      document.querySelectorAll('.prog-track').forEach((t) => {
+        t.addEventListener('click', () => { stopCinema(); setAct(Number(t.dataset.go)); });
+      });
+
+      audioBtn.addEventListener('click', () => {
+        if (audio.paused) audio.play().then(() => audioBtn.classList.add('playing')).catch(() => {});
+        else { audio.pause(); audioBtn.classList.remove('playing'); }
+      });
+
+      let tx = 0;
+      document.getElementById('viewport').addEventListener('touchstart', (e) => { tx = e.changedTouches[0].clientX; }, { passive: true });
+      document.getElementById('viewport').addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - tx;
+        if (Math.abs(dx) > 42) {
+          stopCinema();
+          setAct(dx > 0 ? current + 1 : current - 1);
+        }
+      }, { passive: true });
+
+      const target = new Date('2027-01-01T15:00:00+02:00').getTime();
+      function updateCD() {
+        const diff = Math.max(0, target - Date.now());
+        document.getElementById('d').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('h').textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+        document.getElementById('m').textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+        document.getElementById('s').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+      }
+      updateCD();
+      setInterval(updateCD, 1000);
+
+      document.getElementById('cal-btn').addEventListener('click', () => {
+        const ics = [
+          'BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT',
+          'DTSTART:20270101T130000Z', 'DTEND:20270101T160000Z',
+          'SUMMARY:Mohamed & Noha Wedding | حفل زفاف محمد ونهى',
+          'DESCRIPTION:Arrival at 2:30 PM - يُفضّل الحضور من الساعة ٢:٣٠ عصراً',
+          'LOCATION:Le Ciel Hall (قاعة لوسيال), Maadi Island, Maadi Corniche, Cairo',
+          'END:VEVENT', 'END:VCALENDAR'
+        ].join('\r\n');
+        const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+        const a = document.createElement('a'); a.href = url; a.download = 'Mohamed-Noha-Wedding.ics';
+        document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+        showToast('تم تحميل ملف الموعد للتقويم');
+      });
+
+      document.getElementById('share-btn').addEventListener('click', async () => {
+        const data = {
+          title: 'Mohamed & Noha Wedding | دعوة زفاف محمد ونهى',
+          text: 'نتشرف بدعوتكم لحضور حفل زفاف محمد ونهى - الجمعة ١ يناير ٢٠٢٧ - قاعة لوسيال، جزيرة المعادي',
+          url: window.location.href
+        };
+        if (navigator.share) { try { await navigator.share(data); return; } catch (e) {} }
+        if (navigator.clipboard) { try { await navigator.clipboard.writeText(window.location.href); showToast('تم نسخ رابط الدعوة'); return; } catch (e) {} }
+        showToast('انسخ الرابط من أعلى المتصفح');
+      });
+    })();
+  </script>
+</body>
+</html>
